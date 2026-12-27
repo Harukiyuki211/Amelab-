@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amelab Studio – Setup Server Discord</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,sans-serif;background:#fff;color:#000;line-height:1.6}
+nav{position:sticky;top:0;background:#ffffffee;border-bottom:1px solid #000;padding:14px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+nav a{color:#000;text-decoration:none;margin-left:14px}
+section{max-width:720px;margin:auto;padding:48px 20px}
+h1{font-size:2.4rem;line-height:1.15;margin-bottom:12px}
+h2{margin-bottom:16px}
+.btn{display:inline-block;background:#000;color:#fff;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:10px;margin:18px 8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #000;border-radius:14px;padding:18px}
+.card b{color:#000;font-size:1.2rem;display:block}
+footer{text-align:center;color:#555;padding:28px}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid #000;padding:20px 0 28px;font-weight:800;text-transform:uppercase}
+.steps li::before{content:counter(s);display:block;font-size:5rem;font-weight:900;line-height:1.1;margin-bottom:12px}
+.hero{min-height:90vh}
+.hero h1{font-size:3.2rem;font-weight:900;text-transform:uppercase;line-height:1.05}
+.hero .btn{display:block;max-width:320px;text-align:center;border:3px solid #000;border-radius:50px;padding:16px;margin-top:14px}
+.hero .line{background:#fff;color:#000}
+</style>
+</head>
+<body>
+<nav><strong>Amelab Studio</strong><div><a href="#pakej">Paket</a><a href="#contoh">Contoh</a><a href="#order">Order</a></div></nav>
+
+<section class="hero">
+  <h1>Jasa setup server Discord</h1>
+  <p>Server rapi dan siap pakai. Ceritakan konsepnya, kami yang susun.</p><br>
+  <a class="btn" data-join>Join Server untuk Komisi</a>
+  <a class="btn line" href="https://sociabuzz.com/yuuki_0609/tribe">Pembayaran</a>
+  <a class="btn line" href="#contoh">Contoh</a>
+</section>
+
+<section id="pakej">
+  <h2>Paket</h2>
+  <div class="grid">
+    <div class="card">Basic<b>Rp25.000 / RM5</b></div>
+    <div class="card">Advance<b>Rp50.000 / RM10</b></div>
+    <div class="card">Premium<b>Rp100.000 / RM20</b></div>
+    <div class="card">Exclusive<b>Rp250.000+ / RM50+</b></div>
+  </div>
+</section>
+
+<section id="contoh">
+  <h2>Template server</h2>
+  <div class="grid">
+    <div class="card"><b>Basic</b>Susunan simpel: info, chat dan voice.</div>
+    <div class="card"><b>Aesthetic</b>Nama channel, emoji dan role yang serasi dalam satu tema.</div>
+    <div class="card"><b>Gaming</b>Channel game, mabar dan voice room.</div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>CARA ORDER</h2>
+  <p>Tiga langkah simpel.</p><br>
+  <ol class="steps">
+    <li>Join server &amp; ceritakan server impian kamu</li>
+    <li>Kami rekomendasikan paket &amp; harga sesuai kebutuhan</li>
+    <li>Kami setup, kamu cek hasilnya</li>
+  </ol>
+  <a class="btn" data-join>Pesan sekarang</a>
+</section>
+
+<section id="payment">
+  <h2>Pembayaran</h2>
+  <p>Sepakati paket lewat tiket di server dulu, lalu bayar lewat Sociabuzz. Tulis nama paket dan username Discord kamu.</p>
+  <a class="btn" href="https://sociabuzz.com/yuuki_0609/tribe">Bayar di Sociabuzz</a>
+</section>
+
+<footer>© 2026 Amelab Studio</footer>
+<script>
+// Link join server
+const INVITE = "https://discord.gg/un3zRgKgnu";
+document.querySelectorAll("[data-join]").forEach(a => a.href = INVITE);
+</script>
+</body>
+</html>
